@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #FFF9F0;
+  color: #312C28;
+  font-family: "Noto Sans", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.masthead {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 32px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #D8C3A5;
+  font-family: "Noto Sans", Arial, sans-serif;
+}
+
+.masthead > p {
+  margin: 0;
+  color: #312C28;
+  font-weight: 700;
+}
+
+.masthead > p::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: #145DA0;
+  box-shadow: 0 0 0 3px #E9F1F8;
+  vertical-align: 1px;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  color: #145DA0;
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.market-section a:hover,
+.market-section a:focus-visible {
+  color: #0B3F70;
+}
+
+.main-content {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+main > h1 {
+  max-width: 760px;
+  margin: 0 0 14px;
+  color: #8A321F;
+  font-family: "Merriweather", Georgia, serif;
+  font-size: 48px;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  font-weight: 700;
+}
+
+.main-content > p {
+  max-width: 760px;
+  margin: 0 0 30px;
+  font-size: 18px;
+}
+
+.market-section {
+  margin: 0 0 34px;
+  scroll-margin-top: 24px;
+}
+
+.market-section h2 {
+  margin: 0 0 16px;
+  color: #8A321F;
+  font-family: "Merriweather", Georgia, serif;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.stall-card {
+  min-height: 160px;
+  padding: 20px 22px;
+  background: #FFFFFF;
+  border: 1px solid #D8C3A5;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(138, 50, 31, 0.06);
+}
+
+.stall-card h3 {
+  margin: 0 0 8px;
+  color: #8A321F;
+  font-family: "Merriweather", Georgia, serif;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.stall-card p {
+  margin: 0 0 10px;
+}
+
+.price-line {
+  color: #145DA0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+#gian-hang {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+#gian-hang h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 2px;
+}
+
+.market-section ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.market-section li {
+  margin-bottom: 7px;
+  padding-left: 4px;
+}
+
+.market-section a {
+  color: #145DA0;
+  font-weight: 600;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.site-footer {
+  margin-top: 12px;
+  padding: 18px 32px;
+  background: #FFFFFF;
+  border-top: 1px solid #D8C3A5;
+  text-align: center;
+  color: #312C28;
+  font-size: 14px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 390px) {
+  .masthead {
+    min-height: 64px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 16px;
+  }
+
+  .masthead > p {
+    font-size: 16px;
+  }
+
+  .main-nav {
+    width: 100%;
+  }
+
+  .main-nav ul {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 14px;
+  }
+
+  .main-nav a {
+    font-size: 14px;
+  }
+
+  .main-content {
+    padding: 24px 16px;
+  }
+
+  main > h1 {
+    margin-bottom: 12px;
+    font-size: 34px;
+    line-height: 1.13;
+  }
+
+  .main-content > p {
+    font-size: 16px;
+  }
+
+  .market-section h2 {
+    font-size: 26px;
+  }
+
+  #gian-hang {
+    grid-template-columns: 1fr;
+  }
+
+  #gian-hang h2 {
+    grid-column: auto;
+  }
+
+  .stall-card {
+    min-height: 0;
+  }
+
+  .site-footer {
+    padding: 18px 16px;
+  }
+}
+
+@media (min-width: 391px) and (max-width: 760px) {
+  .masthead {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 20px;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .main-content {
+    padding: 28px 20px;
+  }
+
+  main > h1 {
+    font-size: 38px;
+  }
+
+  #gian-hang {
+    grid-template-columns: 1fr;
+  }
+
+  #gian-hang h2 {
+    grid-column: auto;
+  }
+}
